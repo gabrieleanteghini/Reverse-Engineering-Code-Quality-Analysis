@@ -1,0 +1,10 @@
+Project;MS;AS;CD;HL;UD;LOC;TDI;TDIxKLOC;Rating;TD Dispersion(%);TD Spread(%);TD Hours;Designe Complexity(%);Rigidity(%)
+FudanSELab/ Train-ticket;41;9;3;3;3;18600;224;12;A;98;2;40,8h;7;73
+yun19830206/ CloudShop;6;1;1;0;0;1600;7;4;A;83;1;1,3h;23;68
+JoeCao/ Qbike;10;5;4;1;0;1400;76;54;C;92;6;13,8 h;12;78
+sitewhere/ Sitewhere;15;78;73;4;1;24900;828;33;B;99;1;150,7 h;8;79
+microsoft/ PartsUnlimitedMRPmicro;6;12;6;6;0;5100;254;50;C;94;17;46,2 h;2;82
+DescartesResearch/ TeaStore;6;18;14;4;0;6000;699;117;F;97;12;127,2 h;22;85
+apssouza22/ Java-micro-service;11;14;12;2;0;1800;198;110;F;95;11;36 h;18;79
+micro-services-patterns/ Ftgo-application;7;12;6;6;0;5300;567;107;F;97;7;103,2 h;23;87
+asc-lab/ Micronaut-micro-services-poc;18;22;13;7;2;4000;659;165;F;97;13;119,9 h;12;73

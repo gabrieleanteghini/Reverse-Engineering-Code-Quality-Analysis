@@ -1,0 +1,10 @@
+Project;MS;LOC;Rating;MAINTAINABILITY;DEBT;COVERAGE(%);ISSUE
+FudanSELab/ Train-ticket;41;9205;52;59;D;0;269
+yun19830206/ CloudShop;6;1050;57;60;E;0;362
+JoeCao/ Qbike;10;431;48;66;E;0;275
+sitewhere/ Sitewhere;15;11917;66;62;C;0;1601
+microsoft/ PartsUnlimitedMRPmicro;6;2916;57;56;D;0;711
+DescartesResearch/ TeaStore;6;3708;59;59;D;0;822
+apssouza22/ Java-micro-service;11;555;55;61;D;0;176
+micro-services-patterns/ Ftgo-application;7;1908;83;62;A;0;33
+asc-lab/ Micronaut-micro-services-poc;18;804;52;77;D;0;48
